@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">تاك أليرت</string>
+
+    <!-- HomeScreen -->
+    <string name="permission_required">الإذن مطلوب</string>
+    <string name="permission_message">يحتاج التطبيق إلى إذن للعرض فوق التطبيقات الأخرى</string>
+    <string name="grant_permission">منح الإذن</string>
+    <string name="service_running">الخدمة تعمل</string>
+    <string name="service_stopped">الخدمة متوقفة</string>
+    <string name="video_interval">سيظهر الفيديو كل %d دقيقة</string>
+    <string name="video_display_settings">إعدادات عرض الفيديو</string>
+    <string name="fullscreen_mode">وضع ملء الشاشة</string>
+    <string name="fullscreen_description">عرض الفيديو بملء الشاشة</string>
+    <string name="timing_settings">إعدادات التوقيت</string>
+    <string name="interval_minutes">الفاصل الزمني (دقائق)</string>
+    <string name="decrease">إنقاص</string>
+    <string name="increase">زيادة</string>
+    <string name="quick_settings">الإعدادات السريعة</string>
+    <string name="minutes_short">د</string>
+    <string name="start_service">بدء الخدمة</string>
+    <string name="stop_service">إيقاف الخدمة</string>
+    <string name="note">ملاحظة</string>
+    <string name="info_message">سيظهر الفيديو فوق جميع التطبيقات لمدة 30 ثانية. انقر على الإشعار لفتح التطبيق وإيقاف الخدمة.</string>
+    <string name="permission_dialog_message">يحتاج التطبيق إلى إذن للعرض فوق التطبيقات الأخرى للعمل بشكل صحيح.</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- DashboardScreen -->
+    <string name="performance_summary">ملخص الأداء - آخر 30 يوم</string>
+    <string name="supporters_count">عدد الداعمين</string>
+    <string name="alerts_count">عدد الألرتات</string>
+    <string name="total_revenue">إجمالي الأرباح</string>
+    <string name="last_30_days">آخر 30 يوم</string>
+    <string name="announcement">إعلان</string>
+    <string name="announcement_message">نوته هام : روابط التكامل القديمه لا تعمل بعد التحديث برجاء زيارة قسم روابط التكامل من لوحة التحكم و تحديث الروابط و كذلك ربط إشعارات البت من جديد بالإعدادات الجديدة 👍 بالتوفيق للجميع ❤️</string>
+
+    <!-- Icons (Emojis) -->
+    <string name="icon_supporters">👥</string>
+    <string name="icon_alerts">🔔</string>
+    <string name="icon_revenue">💰</string>
+    <string name="icon_announcement">📢</string>
+    <string name="icon_wave">👋</string>
+
+    <!-- LoginScreen -->
+    <string name="welcome">أهلاً بك!</string>
+    <string name="welcome_subtitle">مرحباً بعودتك إلى تاك أليرت</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="username_email_phone">اسم المستخدم، البريد الإلكتروني أو الهاتف</string>
+    <string name="username_placeholder">اسم المستخدم، البريد أو 01xxxxxxxxxx</string>
+    <string name="password">كلمة المرور</string>
+    <string name="password_placeholder">أدخل كلمة المرور</string>
+    <string name="show_password">إظهار كلمة المرور</string>
+    <string name="hide_password">إخفاء كلمة المرور</string>
+    <string name="remember_me">تذكرني</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="or_sign_up_as">أو سجل كـ</string>
+    <string name="supporter">داعم</string>
+    <string name="content_creator">صانع محتوى</string>
+
+    <!-- OtpVerificationScreen -->
+    <string name="verification">التحقق</string>
+    <string name="verification_title">التحقق من %s</string>
+    <string name="verification_subtitle">أدخل رمز التحقق المرسل إلى %s</string>
+    <string name="verification_code">رمز التحقق</string>
+    <string name="otp">OTP</string>
+    <string name="otp_placeholder">أدخل الرمز المكون من 6 أرقام</string>
+    <string name="didnt_receive_code">لم تتلق الرمز؟ </string>
+    <string name="resend">إعادة إرسال</string>
+    <string name="resend_countdown">إعادة إرسال (%d)</string>
+    <string name="verify">تحقق</string>
+    <string name="verify_type">تحقق من %s</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="phone">الهاتف</string>
+    <string name="back">رجوع</string>
+
+
+
+    <!-- Quick Actions Screen -->
+    <string name="quick_actions_title">إجراءات الوصول السريع</string>
+
+    <!-- Quick Action Cards - Titles -->
+    <string name="qa_custom_alerts_title">إدارة الإشعارات المخصصة</string>
+    <string name="qa_store_visit_title">زيارة إستور القوالب</string>
+    <string name="qa_promo_campaign_title">إنشاء حملة ترويجية</string>
+    <string name="qa_live_goal_title">هدف البث</string>
+    <string name="qa_create_alert_title">إنشاء إشعار</string>
+    <string name="qa_product_requests_title">طلبات ترويج المنتجات</string>
+    <string name="qa_packages_title">الباقات</string>
+    <string name="qa_videos_title">قسم الفيديوهات</string>
+    <string name="qa_integrations_title">روابط التكامل</string>
+    <string name="qa_live_stats_title">إحصائيات البيف</string>
+    <string name="qa_links_title">روابطي</string>
+    <string name="qa_platform_promo_title">ترويج للمنصة</string>
+    <string name="qa_supporter_settings_title">إعدادات آخر داعم</string>
+
+    <!-- Quick Action Cards - Descriptions -->
+    <string name="qa_custom_alerts_desc">إنشاء وتعديل الإشعارات المخصصة</string>
+    <string name="qa_store_visit_desc">اكتشف القوالب الجديدة والمميزة</string>
+    <string name="qa_promo_campaign_desc">قريبا...</string>
+    <string name="qa_live_goal_desc">إنشاء وتحديث هدف تبرعات تفاعلي</string>
+    <string name="qa_create_alert_desc">إنشاء إشعار مخصص جديد للبث</string>
+    <string name="qa_product_requests_desc">إدارة طلبات ترويج المنتجات من الداعمين</string>
+    <string name="qa_packages_desc">باقات مصممة لإرتكك</string>
+    <string name="qa_videos_desc">إدارة فيديوهات التنبيهات</string>
+    <string name="qa_integrations_desc">روابط OBS ومنصة الدعم</string>
+    <string name="qa_live_stats_desc">متابعة إحصائيات البث لحظيا</string>
+    <string name="qa_links_desc">صفحة روابطك الشخصية للمتابعين</string>
+    <string name="qa_platform_promo_desc">احصل على خصم من العمولة</string>
+    <string name="qa_supporter_settings_desc">تخصيص عرض بيانات آخر داعم</string>
+
+    <!-- Badges -->
+    <string name="badge_coming_soon">قريبا</string>
+    <string name="badge_live">LIVE</string>
+    <string name="badge_discount_5">خصم 5%</string>
+
+    <!-- Icons (Emojis) -->
+    <string name="icon_megaphone">📢</string>
+    <string name="icon_shopping_cart">🛒</string>
+    <string name="icon_rocket">🚀</string>
+    <string name="icon_target">🎯</string>
+    <string name="icon_sparkles">✨</string>
+    <string name="icon_briefcase">💼</string>
+    <string name="icon_diamond">💎</string>
+    <string name="icon_video">🎬</string>
+    <string name="icon_link">🔗</string>
+    <string name="icon_chart">📊</string>
+    <string name="icon_bell">🔔</string>
+    <string name="icon_person">👤</string>
+</resources>

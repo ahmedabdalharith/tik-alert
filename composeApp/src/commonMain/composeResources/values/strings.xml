@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">TAK ALERT</string>
+
+    <!-- HomeScreen -->
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_message">The app needs permission to display over other apps</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="service_running">Service Running</string>
+    <string name="service_stopped">Service Stopped</string>
+    <string name="video_interval">Video will show every %d minute(s)</string>
+    <string name="video_display_settings">Video Display Settings</string>
+    <string name="fullscreen_mode">Fullscreen Mode</string>
+    <string name="fullscreen_description">Display video in fullscreen</string>
+    <string name="timing_settings">Timing Settings</string>
+    <string name="interval_minutes">Interval (minutes)</string>
+    <string name="decrease">Decrease</string>
+    <string name="increase">Increase</string>
+    <string name="quick_settings">Quick Settings</string>
+    <string name="minutes_short">m</string>
+    <string name="start_service">Start Service</string>
+    <string name="stop_service">Stop Service</string>
+    <string name="note">Note</string>
+    <string name="info_message">Video will display over all apps for 30 seconds. Tap the notification to open the app and stop the service.</string>
+    <string name="permission_dialog_message">The app needs permission to display over other apps to work properly.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- DashboardScreen -->
+    <string name="performance_summary">Performance Summary - Last 30 Days</string>
+    <string name="supporters_count">Supporters Count</string>
+    <string name="alerts_count">Alerts Count</string>
+    <string name="total_revenue">Total Revenue</string>
+    <string name="last_30_days">Last 30 Days</string>
+    <string name="announcement">Announcement</string>
+    <string name="announcement_message">Important Note: Old integration links no longer work after the update. Please visit the integration links section from the control panel and update the links, as well as reconnect bot notifications with the new settings 👍 Best of luck to everyone ❤️</string>
+
+    <!-- Icons (Emojis) -->
+    <string name="icon_supporters">👥</string>
+    <string name="icon_alerts">🔔</string>
+    <string name="icon_revenue">💰</string>
+    <string name="icon_announcement">📢</string>
+    <string name="icon_wave">👋</string>
+
+    <!-- LoginScreen -->
+    <string name="welcome">Welcome!</string>
+    <string name="welcome_subtitle">Welcome back to TikAlert</string>
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="username_email_phone">Username, Email or Phone</string>
+    <string name="username_placeholder">Username, email or 01xxxxxxxxxx</string>
+    <string name="password">Password</string>
+    <string name="password_placeholder">Enter your password</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="or_sign_up_as">Or sign up as</string>
+    <string name="supporter">Supporter</string>
+    <string name="content_creator">Content Creator</string>
+
+    <!-- OtpVerificationScreen -->
+    <string name="verification">Verification</string>
+    <string name="verification_title">%s Verification</string>
+    <string name="verification_subtitle">Enter the verification code sent to your %s</string>
+    <string name="verification_code">Verification Code</string>
+    <string name="otp">OTP</string>
+    <string name="otp_placeholder">Enter 6-digit code</string>
+    <string name="didnt_receive_code">Didn\'t receive code? </string>
+    <string name="resend">Resend</string>
+    <string name="resend_countdown">Resend (%d)</string>
+    <string name="verify">Verify</string>
+    <string name="verify_type">Verify %s</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone</string>
+    <string name="back">Back</string>
+
+
+
+
+    <!-- Quick Actions Screen -->
+    <string name="quick_actions_title">Quick Access Actions</string>
+
+    <!-- Quick Action Cards - Titles -->
+    <string name="qa_custom_alerts_title">Manage Custom Alerts</string>
+    <string name="qa_store_visit_title">Visit Template Store</string>
+    <string name="qa_promo_campaign_title">Create Promotional Campaign</string>
+    <string name="qa_live_goal_title">Live Stream Goal</string>
+    <string name="qa_create_alert_title">Create Alert</string>
+    <string name="qa_product_requests_title">Product Promotion Requests</string>
+    <string name="qa_packages_title">Packages</string>
+    <string name="qa_videos_title">Videos Section</string>
+    <string name="qa_integrations_title">Integration Links</string>
+    <string name="qa_live_stats_title">Live Stats</string>
+    <string name="qa_links_title">My Links</string>
+    <string name="qa_platform_promo_title">Platform Promotion</string>
+    <string name="qa_supporter_settings_title">Latest Supporter Settings</string>
+
+    <!-- Quick Action Cards - Descriptions -->
+    <string name="qa_custom_alerts_desc">Create and edit custom alerts</string>
+    <string name="qa_store_visit_desc">Discover new and featured templates</string>
+    <string name="qa_promo_campaign_desc">Coming soon...</string>
+    <string name="qa_live_goal_desc">Create and update an interactive donation goal</string>
+    <string name="qa_create_alert_desc">Create a new custom alert for live streaming</string>
+    <string name="qa_product_requests_desc">Manage product promotion requests from supporters</string>
+    <string name="qa_packages_desc">Packages designed to upgrade your experience</string>
+    <string name="qa_videos_desc">Manage alert videos</string>
+    <string name="qa_integrations_desc">OBS and donation platform links</string>
+    <string name="qa_live_stats_desc">Track live stream statistics in real time</string>
+    <string name="qa_links_desc">Your personal links page for followers</string>
+    <string name="qa_platform_promo_desc">Get a commission discount</string>
+    <string name="qa_supporter_settings_desc">Customize the display of the latest supporter data</string>
+
+    <!-- Badges -->
+    <string name="badge_coming_soon">Coming Soon</string>
+    <string name="badge_live">LIVE</string>
+    <string name="badge_discount_5">5% OFF</string>
+
+    <!-- Icons (Emojis) -->
+    <string name="icon_megaphone">📢</string>
+    <string name="icon_shopping_cart">🛒</string>
+    <string name="icon_rocket">🚀</string>
+    <string name="icon_target">🎯</string>
+    <string name="icon_sparkles">✨</string>
+    <string name="icon_briefcase">💼</string>
+    <string name="icon_diamond">💎</string>
+    <string name="icon_video">🎬</string>
+    <string name="icon_link">🔗</string>
+    <string name="icon_chart">📊</string>
+    <string name="icon_bell">🔔</string>
+    <string name="icon_person">👤</string>
+
+</resources>
